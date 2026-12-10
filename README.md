@@ -86,10 +86,10 @@ Hum sab GitHub par separate branches mein kaam karenge.
 
 | Member | Branch Name      |
 | ------ | ---------------- |
-| M1     | feature/frontend |
-| M2     | feature/backend  |
-| M3     | feature/database |
-| M4     | feature/ml-model |
+| Nitya  | feature/frontend |
+| Me     | feature/backend  |
+| Jeetika| feature/database |
+| Arpita | feature/ml-model |
 
 ### Important Rules
 
